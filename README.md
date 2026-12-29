@@ -78,7 +78,15 @@ wget https://github.com/CachyOS/Server-Edition/releases/latest/download/SHA256SU
 sha256sum --ignore-missing -c SHA256SUMS
 ```
 
-`sha256sum` contrôle l’intégrité, pas l’origine. Les releases fournissent aussi une signature `SHA256SUMS.sig`, à vérifier avec `gpg --verify SHA256SUMS.sig SHA256SUMS` après import de la clé publique du projet.
+`sha256sum` contrôle l’intégrité, pas l’origine. Vérifiez aussi la signature avec la clé de publication indiquée dans le [dépôt officiel](https://github.com/CachyOS/Server-Edition) :
+
+~~~bash
+wget https://github.com/CachyOS/Server-Edition/releases/latest/download/SHA256SUMS.sig
+gpg --keyserver keyserver.ubuntu.com --recv-keys F3B607488DB35A47
+gpg --verify SHA256SUMS.sig SHA256SUMS
+~~~
+
+La sortie doit indiquer `Good signature`, avec une empreinte principale se terminant par `F3B6 0748 8DB3 5A47`. Sinon, n’utilisez pas l’image.
 
 ### 4. Créer la VM et importer le disque
 
