@@ -5,7 +5,7 @@
 ![Proxmox VE](https://img.shields.io/badge/Proxmox-VE-E57000?logo=proxmox&logoColor=white)
 ![Langue](https://img.shields.io/badge/langue-fran%C3%A7ais-blue)
 [![Licence](https://img.shields.io/badge/licence-CC_BY--NC_4.0-lightgrey)](https://creativecommons.org/licenses/by-nc/4.0/deed.fr)
-![Dernier commit](https://img.shields.io/github/last-commit/valorisa/cachyos-server-proxmox-fr)
+![Dernier commit](https://img.shields.io/github/last-commit/valorisa/CachyOS-Server-Proxmox-Fr)
 
 Fiche en français sur l’édition serveur de [CachyOS](https://cachyos.org/), distribution basée sur Arch Linux et axée sur la performance.
 
